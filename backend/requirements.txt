@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+psycopg2-binary
+SQLAlchemy
+python-clerk-sdk
+python-dotenv
+stripe
